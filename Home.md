@@ -18,7 +18,7 @@ The latest version has been rewrote, the whole architecture is totally changed, 
 
 ### IPC Mechanism ###
 
-![](IPC.png)
+[[IPC.png]]
 
 #### Architecture ####
 - Communication between Android App and native process via Unix socket
