@@ -14,7 +14,7 @@ It offers the following information.
 OS Monitor runs a native execute binary to collecting data that will be transferred to Android UI App via IPC, the native binary calls "OSMCore" is wrote by C++. 
 
 ## What's New ? ##
-The latest version has been rewrote, the whole architecture is totally changed, 1.x ~ 2.x always use JNI to receive data form C library, it causes some problems that like maintain and expend, 3.x try to solve legacy issues and improve performance, it bases on new mechanism which is introduced on the following section.
+The latest version has been rewrote, the whole architecture is totally changed, 1.x ~ 2.x always use JNI to receive data form C library, it causes some problems that like maintenance, 3.x try to solve issues and improve performance, it bases on new mechanism which introduces on the following section.
 
 ### IPC Mechanism ###
 
