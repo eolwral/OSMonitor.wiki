@@ -20,7 +20,7 @@ The latest version has been rewrote, the whole architecture is totally changed, 
 
 [[IPC.png]]
 
-#### Architecturer ####
+#### Architecture ####
 - Communication between Android App and native process via Unix socket
 - All requests or responses are serialized by Google Protocol Buffer
 - Data could be reused if the request is equal in a short time 
