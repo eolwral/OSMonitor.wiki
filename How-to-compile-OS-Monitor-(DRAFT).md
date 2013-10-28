@@ -10,7 +10,7 @@
 3. Add "actionbarsherlock" as a library.<br> [[Library.png]] 
   
 4. Add a build step on your project settings or you can execute this batch file after you complied the project. <br> [[BuildStep.png]]
-> If you are using Mac or Linux, please create a new shell script bases on "install_binary.bat", you must make sure all required binary have been moved asset directory with current file name, otherwise it won't work.
+> If you are using Mac or Linux, please create a new shell script bases on "install_binary.bat", you must make sure all required binary have been moved to asset directory with current file name, otherwise it won't work.
 
 5. Build all project and export your own APK.
 
