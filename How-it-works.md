@@ -1,4 +1,3 @@
-## How it works ##
 OS Monitor runs a native execute binary to collecting data that will be transferred to Android UI App via IPC, the native binary calls "OSMCore" is wrote by C++. 
 
 ## What's New ? ##
