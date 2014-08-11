@@ -3,8 +3,7 @@ OS Monitor - How to compatible with Android L?
 + Please read "How to SU" (http://su.chainfire.eu/) first, there are many useful information that can help you to solve some problems.
 
 1. PIE security check
-Add "LOCAL_LDFLAGS += -pie" in your Android.mk and recompile it.  
-If your binary need to run on Android 2.x, you must have to prepare a non-PIE binary, otherwise, it will crash.
+Add "LOCAL_LDFLAGS += -pie" in your Android.mk and recompile it. If your binary need to run on Android 2.x, you must have to prepare a non-PIE binary, otherwise, it will crash.
 
 2. Change IPC mechanism
 If you are using "unix domain socket" to communicate with daemon, you need to replace it with local tcp socket, because SELinux won't allow it, and also remember to run with properly security context "u:r:system_app:s0"
