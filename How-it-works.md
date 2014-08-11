@@ -8,13 +8,13 @@ The latest version has been rewrote, the whole architecture is totally changed, 
 [[IPC.png]]
 
 #### Architecture ####
-- Communication between Android App and native process via Unix socket
+- Communication between Android App and native process via local TCP socket
 - All requests or responses are serialized by Google Protocol Buffer
 - Data could be reused if the request is equal in a short time 
 - Maximum 8 connections at same time
 
 #### Security ####
-It bases on Unix Socket with a fixed name, if anyone knows the fixed name, he can easy hijack it with own app, a security token are used to prevent hijack, any connection need to offer a token for validating, otherwise, the connection will be disconnected.
+It bases on local TCP Socket with a fixed port number, if anyone knows the fixed port, he can easy hijack it with own app, a security token are used to prevent hijack, any connection need to offer a token for validating, otherwise, the connection will be disconnected.
 
 #### Other ####
 - All data are serialized and reusable.
