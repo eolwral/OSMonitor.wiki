@@ -6,7 +6,7 @@
    * Android Studio 
    
    
-#### Compile with 
+#### Steps ####
 
 1. Clone soruce code from GitHub
 
