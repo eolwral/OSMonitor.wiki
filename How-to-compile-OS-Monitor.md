@@ -1,19 +1,47 @@
-**Please follow steps like below**
+## How to compile OS Monitor ? ##
 
-1. Fetch all necessary projects from GitHub
- * OSMonitor - https://github.com/eolwral/OSMonitor
- * Android Support Library V7 Appcompat [Form Android SDK]
- * Volley - https://android.googlesource.com/platform/frameworks/volley
- * ColorPick Preference - https://github.com/eolwral/android-ColorPickerPreference
+***Notice: You should compile it with Android Stuido, Ecslipse isn't supported now***
 
-2. Import three projects with **Eclipse**. (Please install ADT, SDK and NDK first)
- 
-3. Add "android-support-v7-appcompat", "ColoPick Prefrence" and "Volley" as libraries.<br> [[Library.png]] 
-  
-4. Add a build step on your project settings or you can execute this batch file after you complied the project. <br> [[BuildStep.png]]
-> If you are using Mac or Linux, please create a new shell script bases on "install_binary.bat", you must make sure all required binary move to asset directory with current file name, otherwise it won't work.
+#### Prerequisite ####
+   * Android SDK
+   * Android NDK
+   * Android Studio 
+   
+   
+#### Compile with 
 
-5. Build all project and export your own APK.
+1. Clone soruce code from GitHub
+
+  ```
+   git clone git@github.com:eolwral/OSMonitor.git
+  ```
+
+2. Pull all git submoudles
+
+  ```
+  cd OSMonitor
+  git submodule update --init --recursive
+  ```
+
+3. Create a debug keystore 
+
+  ```
+  cd app
+  keytool -genkeypair -alias androiddebugkey -keypass android -keystore debug.keystore -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999
+  ```
+
+4. Import the project with Android Studio
+
+[[Project.png]]
+
+5. Setup the NDK 
+
+   * Open Module Settings for the project
+   * Setup the current NDK directory
+
+[[NDK.png]]
+
+6. Compile the project with Android Studio 
 
 ***
 
