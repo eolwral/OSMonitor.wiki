@@ -1,5 +1,3 @@
-## How it works? ##
-
 OS Monitor is built with 2 major components, the first compoenet is a native execute binary runs on background in order to collect system informaiton, the second component is an user interface which is responsbility for rendering data on screen.
 
 When UI component sends a request, the background binary will collect and serilized data, the serilzed data will be transfer via IPC and render on screen.

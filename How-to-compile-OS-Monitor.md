@@ -1,5 +1,3 @@
-## How to compile OS Monitor ? ##
-
 ***Notice: You should compile it with Android Stuido, Ecslipse isn't supported now***
 
 #### Prerequisite ####
