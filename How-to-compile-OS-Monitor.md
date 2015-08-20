@@ -31,15 +31,15 @@
   ```
 
 4. Import the project with Android Studio
-
-[[Project.png]]
+   
+   [[Project.png]]
 
 5. Setup the NDK 
 
    * Open Module Settings for the project
    * Setup the current NDK directory
 
-[[NDK.png]]
+   [[NDK.png]]
 
 6. Compile the project with Android Studio 
 
